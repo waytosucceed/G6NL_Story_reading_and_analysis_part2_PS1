@@ -1,0 +1,62 @@
+{
+  "heading": "Story reading and analysis-II",
+  "topics": [
+    {
+      "heading": "Story reading and analysis-II",
+      "questions":[
+  {
+    "questionNo": 1,
+    "question": "What does the word “fascinated” mean?",
+    "options": [
+      "Very bored",
+      "Very tired",
+      "Extremely interested or attracted to something"
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 2,
+    "question": "Choose the correct sentence using the word “gazed.”",
+    "options": [
+      "She gazed at the beautiful sunset over the ocean.",
+      "She gazed her homework quickly.",
+      "She gazed the song loudly."
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 3,
+    "question": "What does “bewildered” mean?",
+    "options": [
+      "Very excited",
+      "Very confused or puzzled",
+      "Very happy"
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 4,
+    "question": "Choose the correct meaning of the proverb “Good things come to those who wait.”",
+    "options": [
+      "Success happens immediately.",
+      "Waiting patiently and working hard brings good results.",
+      "You should never wait for anything."
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 5,
+    "question": "What does the proverb “Hope for the best; prepare for the worst” mean?",
+    "options": [
+      "Only think about bad things.",
+      "Be hopeful but also ready if things don’t go well.",
+      "Never plan anything ahead."
+    ],
+    "answer": 1
+  }
+]
+
+
+    }
+  ]
+}
